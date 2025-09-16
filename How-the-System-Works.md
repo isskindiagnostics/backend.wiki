@@ -11,8 +11,11 @@ This queue-based architecture ensures:
     
 * **Isolation of responsibilities**: Python handles inference, Node handles requests and queueing.
     
+<br />
 
 * * *
+
+<br />
 
 
 # ⚙️ Why This Architecture?
