@@ -13,9 +13,11 @@ In perfect conditions, this would mean that we could run up to 18 jobs at once b
     
 That gives us a safe max of **8–10 concurrent jobs**, depending on other running processes, OS needs, and log activity.
 
+<br />
 
 * * *
 
+<br />
 
 # ⛑️ Extra Sefety Meajures
     
