@@ -1,0 +1,5 @@
+Modern machine learning applications often need to serve many users while running on limited infrastructure. If you've ever tried running a Python-based ML model on a server with little RAM, you know how fragile and crash-prone it can get, especially when multiple users try to upload images at once.
+
+This project addresses that problem head-on. We're building a robust, scalable backend system for image analysis using two the YOLO algorithm. The goal is to safely support multiple users uploading images for inference, without overwhelming the system or running out of memory, even when deployed on smaller servers.
+
+Instead of processing every request immediately, we introduce smart request handling with a queue system. Incoming user requests are queued, processed one at a time (or a few at a time, based on available memory), and their results are stored in a cloud database. This gives us a reliable system that can handle burst traffic gracefully without requiring large-scale infrastructure.
